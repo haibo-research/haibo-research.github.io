@@ -24,8 +24,8 @@
       :root {
         --text-color: #333333;
         --light-text: #555555;
-        --link-color: #1a73e8;
-        --link-hover: #115293;
+        --link-color: #496580;
+        --link-hover: #BF5700;
         --bg-color: #ffffff;
         --border-color: #e0e0e0;
       }
@@ -57,11 +57,14 @@
       a {
         color: var(--link-color);
         text-decoration: none;
+        transition: color 0.2s ease;
       }
 
       a:hover {
-        text-decoration: underline;
         color: var(--link-hover);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-thickness: 1px;
       }
 
       h1,
@@ -248,7 +251,7 @@
 
       .pub-links a:hover {
         background-color: #e8eaed;
-        color: #1a73e8;
+        color: var(--link-hover);
         text-decoration: none;
       }
 
@@ -293,7 +296,7 @@
       <div class="profile-text">
         <h1>Haibo Liu | 刘海波</h1>
         <p>
-          I am a postdoctoral researcher at the Department of Computer Science, the University of Texas at Austin, working with <a href="https://www.cs.utexas.edu/~huangqx/">Qixing Huang </a> and <a  href="https://geopavlakos.github.io/"> Georgios Pavlakos </a>. Prior to UT, I obtained my Ph.D. degree from the Department of Mathematical Sciences at Tsinghua University, advised by <a href="https://math.tsinghua.edu.cn/mathen/info/1312/3493.htm">Junqing Chen</a>. My doctoral research focused on inverse problems, particularly 3D geometric inverse problems in electromagnetic scattering, with my <a href="博士毕业论文.pdf" target="_blank">dissertation</a> recognized as an Outstanding Doctoral Dissertation of Tsinghua University.
+          I am a postdoctoral researcher at the Department of Computer Science, the University of Texas at Austin, working with <a href="https://www.cs.utexas.edu/~huangqx/">Qixing Huang </a> and <a  href="https://geopavlakos.github.io/"> Georgios Pavlakos </a>. Prior to UT, I obtained my Ph.D. degree from the Department of Mathematical Sciences at Tsinghua University, advised by <a href="https://math.tsinghua.edu.cn/mathen/info/1312/3493.htm">Junqing Chen</a>. My doctoral research focused on inverse problems, particularly 3D geometric inverse problems in electromagnetic process, with my <a href="博士毕业论文.pdf" target="_blank">dissertation</a> recognized as an Outstanding Doctoral Dissertation of Tsinghua University.
         </p>
         <p>My current research focuses on <b> 3D Computer Vision</b>.</p>
 
